@@ -19,7 +19,7 @@ const features = [
   },
   {
     icon: Sparkles,
-    title: 'AI vocabulary explanations',
+    title: 'Word-by-word explanations',
     body: 'Tap any word for a clear, contextual explanation — not a wall of dictionary entries.',
   },
   {

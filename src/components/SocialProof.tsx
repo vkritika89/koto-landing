@@ -4,7 +4,7 @@ import { Section, Stagger, StaggerItem } from './ui'
 const items = [
   { icon: Rocket, label: 'Launching Soon' },
   { icon: Clapperboard, label: 'Built for Anime Fans' },
-  { icon: Sparkles, label: 'AI Powered' },
+  { icon: Sparkles, label: 'Smart Learning' },
   { icon: Smartphone, label: 'iOS & Android' },
 ]
 

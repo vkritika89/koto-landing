@@ -59,7 +59,7 @@ const screens: Screen[] = [
         <p className="text-xs text-sky-200">がんばる · ganbaru</p>
         <p className="text-sm text-white/90">to do one&apos;s best; to persevere</p>
         <div className="rounded-xl bg-white/5 p-3 text-[11px] leading-relaxed text-white/70">
-          AI tip: Often used as encouragement — 「頑張って！」means “You got this!”
+          Tip: Often used as encouragement — 「頑張って！」means “You got this!”
         </div>
         <button
           type="button"

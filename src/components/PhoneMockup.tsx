@@ -89,7 +89,7 @@ function LessonCard({ lesson }: { lesson: Lesson }) {
             Tap a word
           </span>
           <span className="rounded-full bg-white/15 px-2.5 py-1 text-[10px] font-medium backdrop-blur-sm">
-            AI explain
+            Explain
           </span>
         </div>
       </div>

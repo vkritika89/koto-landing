@@ -13,7 +13,7 @@ const steps = [
   },
   {
     step: '03',
-    title: 'Get an AI explanation',
+    title: 'Get an instant explanation',
     body: 'Not a dictionary dump. Context-aware help that matches how the word is used in that exact sentence.',
   },
   {

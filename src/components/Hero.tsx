@@ -1,11 +1,17 @@
-import { motion } from 'framer-motion'
-import { Play } from 'lucide-react'
-import { PhoneMockup } from './PhoneMockup'
+import { motion } from "framer-motion";
+import { Play } from "lucide-react";
+import { PhoneMockup } from "./PhoneMockup";
 
 export function Hero() {
   return (
-    <section id="top" className="bg-mesh relative overflow-hidden pt-28 pb-16 sm:pt-32 sm:pb-24">
-      <div className="bg-soft-grid pointer-events-none absolute inset-0" aria-hidden />
+    <section
+      id="top"
+      className="bg-mesh relative overflow-hidden pt-28 pb-16 sm:pt-32 sm:pb-24"
+    >
+      <div
+        className="bg-soft-grid pointer-events-none absolute inset-0"
+        aria-hidden
+      />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-8">
         <div className="max-w-xl">
@@ -36,8 +42,9 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, delay: 0.12 }}
           >
-            Short video lessons you swipe through — tap any word for AI explanations,
-            save vocab, and build a habit that actually sticks.
+            Learn naturally through short, swipeable lessons. Tap any word for
+            instant explanations, save vocabulary, and build a daily habit that
+            actually sticks.
           </motion.p>
 
           <motion.div
@@ -67,7 +74,8 @@ export function Hero() {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.35 }}
           >
-            Built for anime fans, travelers, and anyone tired of boring textbooks.
+            Built for anime fans, travelers, and anyone tired of boring
+            textbooks.
           </motion.p>
         </div>
 
@@ -81,5 +89,5 @@ export function Hero() {
         </motion.div>
       </div>
     </section>
-  )
+  );
 }

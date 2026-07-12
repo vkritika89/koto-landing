@@ -10,7 +10,7 @@ const faqs = [
   },
   {
     q: 'Is it free?',
-    a: "There will be a free tier so anyone can start learning. Premium features (deeper AI explanations, advanced paths, and extras) will be optional. Founding members on the waitlist get special pricing.",
+    a: "There will be a free tier so anyone can start learning. Premium features (deeper explanations, advanced paths, and extras) will be optional. Founding members on the waitlist get special pricing.",
   },
   {
     q: 'Will Android be supported?',

@@ -12,7 +12,7 @@ const problems = [
 const solutions = [
   'Learn while you scroll — like your favorite feed',
   'Bite-sized lessons you finish in seconds',
-  'AI explanations the moment you get stuck',
+  'Instant explanations the moment you get stuck',
   'Anime-inspired examples that make real Japanese feel familiar',
   'A habit that fits into the time you already waste',
 ]
